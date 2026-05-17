@@ -2,7 +2,7 @@
 
 ## Jeongbin Jo
 
-**Physics · quantum computing · blockchain (Sui)**
+**Physics · Quantum Computing · Computational Science & Engineering**
 
 [Website](https://jeongbin.pages.dev/)
 
@@ -10,15 +10,19 @@
 
 ---
 
-### At a glance
+Undergraduate at **Yonsei University** — **Physics (B.Sc.) & Integrated Technology (double major)**, Seoul. Most of what I ship on GitHub sits at the intersection of the three threads below.
 
-- **Undergraduate** at **Yonsei University** — **Physics (B.Sc.) & Integrated Technology (double major)**, Seoul  
-- **Quantum algorithms** and **Hamiltonian simulation** (including VQE-style workflows), plus **benchmarking** against classical baselines · **Quantum ML**: diffusion/generative modelling (QAMP)  
-- **QIYA · QISCA** — quantum algorithm/computing researcher; **computational science (PDE)** internship (**MPMC Lab**); **Seoul Quantum Campus** incubatee (PennyLane + TensorFlow); **BlockBlock · DanB** (PQC awareness, Rust/Move/Sui dApps); **KAIST–MIT Winter Camp ’26** researcher  
-- **Qiskit Advocate** · IBM **Qiskit v2 Associate** *(May 2026)* · **2nd**, Qiskit Hackathon Taiwan (NTUIBM Hub) ’25 · **Challenger**, 2025 Quantum Challenge (SKKU QIRC)  
-- Papers (Feb. 2026): **deterministic ground-state preparation via power–cosine-filtered time evolution** · **enhancing quantum diffusion models for complex image generation** *(QAMP track)*  
+### Physics
 
-**Repos on this account (rough signal):** **35** public · GitHub tends to classify a lot as **Jupyter Notebook** · **Python** next, then sporadic **TypeScript/JavaScript**, **Rust**, etc.
+Condensed-matter and algorithmic questions drive the modeling: **Hamiltonian structure**, **ground-state preparation**, and how approximations in time evolution show up in observables. My **first-author work** (Feb. 2026) is on **deterministic ground-state preparation via power–cosine filtering of time-evolution operators**. The same lens carries into numerics: which discretizations and filters keep the physics legible when you move to a circuit or a laptop-scale simulation.
+
+### Quantum Computing
+
+With **QIYA · QISCA** I mostly build and benchmark **Hamiltonian simulation** and noise-aware ansatz variants in **variational and sampling-style** frameworks (including **sample-based Krylov / SKQD** sketches) using **Qiskit** and **PennyLane**, against classical references on the same problems. A second thread is **quantum machine learning** — **diffusion-style models for image generation** under the **Qiskit Advocate Mentoring Program** (paper Feb. 2026). Outside code: **Qiskit Advocate** · IBM **Qiskit v2 Associate** *(May 2026)* · **Qiskit Fall Fest @ Yonsei 2025** (co‑org · intro quantum-informatics talk) · **2nd**, Qiskit Hackathon Taiwan (NTU–IBM Hub) ’25 · **Challenger**, 2025 Quantum Challenge (SKKU QIRC).
+
+### Computational Science & Engineering
+
+Classical numerical methods stay in the loop. At **MPMC Lab** I worked on **computational PDEs** and **hybrid quantum–classical Poisson pipelines** that compare integration schemes honestly. Elsewhere (**Seoul Quantum Campus** incubatee) I **prototyped** **PennyLane + TensorFlow** models on applied finance-style settings. Tools are mostly **Python / SciPy-stack** scientific code, plus **Rust / TypeScript / Move** where a project needs a real software boundary — e.g. **post-quantum cryptography** literacy and **Sui** dApps with **BlockBlock · DanB**, and miscellaneous research utilities (**KAIST–MIT Winter Camp ’26**, courseware, cert prep).
 
 <p align="left">
   <a href="https://github.com/dolf3131?tab=repositories"><img src="https://img.shields.io/badge/public%20repos-35-181717?style=flat-square&logo=github&logoColor=white" alt="Public repositories"></a>
@@ -33,22 +37,12 @@
   <img src="https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white" alt="LaTeX" />
 </p>
 
-[![Tools I use most often (CV-aligned)](https://skillicons.dev/icons?i=py,pytorch,tensorflow,rust,ts,js,cpp,latex&perline=10)](https://github.com/dolf3131?tab=repositories)
+[![Stack](https://skillicons.dev/icons?i=py,pytorch,tensorflow,rust,ts,js,cpp,latex&perline=10)](https://github.com/dolf3131?tab=repositories)
 
----
-
-### About
-
-I work mostly in **quantum circuits and numerical experiments** — VQE-oriented Hamiltonian simulation, **noise-aware ansätze**, and comparing against classical benchmarks with **Qiskit**, **PennyLane**, and standard scientific Python. A parallel thread looks at **structured time-evolution filtering** for **deterministic ground-state preparation** *(first-author work)*.
-
-I’ve spent time on **hybrid quantum–classical PDE ideas** *(Poisson/QSR‑style prototypes)* on the one hand, and **quantum ML** on the other *(diffusion models under the QAMP umbrella)* — in both cases the emphasis is less on flashy demos than on **clear baselines** and reproducible notebooks.
-
-In **BlockBlock / DanB** I paired **post-quantum cryptography** reviews with **Rust/Move/Sui** dApps. I co-organized **Qiskit Fall Fest @ Yonsei 2025**, gave an intro **quantum informatics** talk, and publish small **utilities** for courses, certifications, and day-to-day research workflow.
-
-Longer prose → **[jeongbin.pages.dev](https://jeongbin.pages.dev/)**
+Longer narrative → **[jeongbin.pages.dev](https://jeongbin.pages.dev/)**
 
 <div align="center">
 
-<sub>Profile README repo: <a href="https://github.com/dolf3131/dolf3131"><code>dolf3131/dolf3131</code></a></sub>
+<sub>Profile README: <a href="https://github.com/dolf3131/dolf3131"><code>dolf3131/dolf3131</code></a></sub>
 
 </div>
