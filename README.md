@@ -1,54 +1,38 @@
 <div align="center">
 
-# Jeongbin Jo · 조정빈
+## Jeongbin Jo
 
-**Quantum · software · hacking & learning**
+**Quantum computing · software · learning in public**
 
-[Website](https://jeongbin.pages.dev/) · [GitHub profile](https://github.com/dolf3131)
+[Website](https://jeongbin.pages.dev/)
 
 </div>
 
 ---
 
-### 안녕하세요
+Hi — I'm a student at **Yonsei University** (**South Korea**). Most of my recent work clusters around **quantum software**: building small tools, experimenting with models, and trying to compare results honestly when vendors and platforms disagree about “advantage.”
 
-연세대에서 공부하고 있고, **양자컴퓨팅**과 소프트웨어 프로젝트에 관심이 많습니다. Qiskit·PennyLane 생태계, 해커톤, 그리고 **양자 디퓨전 / 양자 이점(quantum advantage)** 같은 주제도 꾸준히 다루고 있어요.
+I've spent meaningful time **pushing diffusion-style ideas toward more complex regimes** (*quantum diffusion / generative pipelines* — the kind of messy research where benchmarks, baselines, and “what counts as improvement” matter as much as the model itself). Related code and notes live beside that line of inquiry in my repositories; I'm less interested in a polished demo than in making the experimentation **reproducible** and easy to revisit.
 
-| | |
-| :--- | :--- |
-| **School** | Yonsei University |
-| **Location** | South Korea |
-| **Site** | [jeongbin.pages.dev](https://jeongbin.pages.dev/) |
+Alongside modeling, I've worked on infrastructure-flavored prototypes: **a platform-agnostic place to gather and compare experimental quantum-advantage claims** so hype doesn’t accidentally replace spreadsheets. Separately I've built utilities around **education and certifications** (*e.g.* generating practice material tailored to newer Qiskit exam tracks), plus the usual scattering of hackathon and community repos where the goal was to ship something concrete under time pressure.
 
-> GitHub 프로필에 보이는 이 영역은 **`dolf3131/dolf3131` 저장소의 `README.md`**로 꾸밉니다.
+Day to day I'm curious about **how quantum programs are authored, validated, and taught** across ecosystems (think Qiskit, PennyLane-ish workflows, notebooks, and small web surfaces), and about **whether improved models show up clearly in metrics you can defend**. If that sounds like something you’re exploring too, I'd love to connect.
 
----
+Outside of repos, **[jeongbin.pages.dev](https://jeongbin.pages.dev/)** is the best overview of where I publish longer-form thoughts.
 
-### 강조 레포지토리
+<details>
+<summary><strong>Quick facts</strong></summary>
 
-| Project | 한 줄 소개 |
-| -------- | --------- |
-| [Enhancing-Quantum-Diffusion-Models-for-Complex-Image-Generation](https://github.com/dolf3131/Enhancing-Quantum-Diffusion-Models-for-Complex-Image-Generation) | 양자 디퓨전 모델 관련 탐구 |
-| [quantum-diffusion-models-code](https://github.com/dolf3131/quantum-diffusion-models-code) | 구현 코드 |
-| [quantum-advantage-tracker.github.io](https://github.com/dolf3131/quantum-advantage-tracker.github.io) | 플랫폼 간 양자 이점 실험 비교 프레임워크 |
-| [korean-community](https://github.com/dolf3131/korean-community) | 커뮤니티 / 협업 |
-| [QiskitV2xExamGen](https://github.com/dolf3131/QiskitV2xExamGen) | IBM Qiskit 개발자 인증 시험용 문제 생성기 |
-| [2026-IQuHACK](https://github.com/dolf3131/2026-IQuHACK) | IQuHack |
-| [NTU-IBM-hackathon2025-team8](https://github.com/dolf3131/NTU-IBM-hackathon2025-team8) | NTU×IBM 해커톤 데이터 |
+- Based in South Korea · studying at Yonsei University  
+- Comfortable in Python-heavy scientific stacks; quantum SDKs appear often in what I ship  
+- Public work spans research-style experiments, small tools, and hackathon artefacts  
 
-더 많은 활동은 [Repositories](https://github.com/dolf3131?tab=repositories&q=&type=&language=&sort=) 탭에서 볼 수 있어요.
-
----
-
-### 요즘 스택 (대략)
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Qiskit](https://img.shields.io/badge/Qiskit-6929C4?style=flat&logo=qiskit&logoColor=white)
+</details>
 
 ---
 
 <div align="center">
 
-*Last updated · README is version-controlled in this repo — edit freely.*
+<sub>This README is sourced from <a href="https://github.com/dolf3131/dolf3131"><code>dolf3131/dolf3131</code></a>. If it isn’t rendering on my profile yet, GitHub caches aggressively — try a hard refresh or another browser/incognito tab.</sub>
 
 </div>
